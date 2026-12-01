@@ -1,6 +1,7 @@
 
 # No cola, no research.
 Powered by cola and curiosity. 
+
 **I'm new, but ready to fight my own code.**
 
 <img width="240" height="240" alt="S__41984003" src="https://github.com/user-attachments/assets/5b162efc-05ef-473b-a901-c76c634b543b" />
