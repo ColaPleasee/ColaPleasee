@@ -1,4 +1,7 @@
 ## Hi there 👋
+No cola, no research
+Powered by cola and curiosity.
+
 
 <!--
 **ColaPleasee/ColaPleasee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
